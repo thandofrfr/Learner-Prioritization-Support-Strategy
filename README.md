@@ -1,7 +1,6 @@
 # Learner Prioritization & Support Strategy
 
-
-Learner Prioritization & Support Strategy (1).pdf
+[Learner Prioritization & Support Strategy (1).pdf](https://github.com/user-attachments/files/36157537/Learner.Prioritization.Support.Strategy.1.pdf)
 
 ---
 
