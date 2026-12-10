@@ -21,7 +21,6 @@
 ---
 
 ## 3. Data Preparation & Key Engineering Decisions
-*(Keep this concise—show hiring managers you understand messy real-world data.)*
 * **Schema & Joins:** Merged [2] relational tables on `[student_id]` after resolving duplicate records and mismatched data types.
 * **Handling Missing & Edge Cases:** Standardized inconsistent category labels and documented null handling for missing survey responses rather than dropping rows blindly. Filled in missing values (eg. Absences) using median of the whole column. 
 * **Feature Engineering:** Created `[performance]` (e.g., `grade_delta = G2 - G1`) to capture momentum rather than relying solely on static snapshots.
@@ -46,8 +45,8 @@
 ## 6. Repository Structure
 ```text
 ├── data/
-│   ├── raw/                 # Original immutable data or API extraction scripts
-│   └── processed/           # Cleaned outputs ready for BI/reporting
+│   ├── raw/                 # Original immutable data
+│   └── processed/           # Cleaned outputs ready for reporting
 ├── notebooks/
 │   ├── 01_data_cleaning.ipynb
 │   └── 02_eda_and_scoring.ipynb
