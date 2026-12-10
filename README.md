@@ -1,8 +1,7 @@
 # Learner Prioritization & Support Strategy
 
 
-![Project Hero Visual](Learner Prioritization & Support Strategy (1).pdf)
-*(Tip: Embed a crisp screenshot of your main Power BI/Tableau dashboard, key chart, or final output table right here so recruiters see tangible results immediately.)*
+Learner Prioritization & Support Strategy (1).pdf
 
 ---
 
