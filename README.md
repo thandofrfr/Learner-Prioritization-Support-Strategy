@@ -8,16 +8,15 @@
 * **Business Problem:** Academic coordinators lacked a systematic way to identify at-risk students early in the term, leading to reactive rather than proactive support.
 * **Solution:** Built an automated Python cleaning pipeline and rule-based prioritization model to segment 1,000+ student records by grade trajectory and structural barriers.
 * **Key Impact / Headline Findings:**
-  * **[Metric 1]:** Identified **107 persistent low-performing learners (10.7%)** scoring below 10 across consecutive assessments.
-  * **[Metric 2]:** Isolated **high commute time + low weekly study time** as the strongest compounding risk factor among declining students.
+  *  Identified **107 persistent low-performing learners (10.7%)** scoring below 10 across consecutive assessments.
+  *  Isolated **high commute time + low weekly study time** as the strongest compounding risk factor among declining students.
 
 ---
 
 ## 2. Tech Stack & Methods
 * **Data Cleaning & Transformation:** Python (`pandas`, `numpy`, `openpyxl`) / Excel
 * **Analysis & Modeling:** Exploratory Data Analysis (EDA), Cohort/Trajectory Delta Scoring, Rule-Based Segmentation
-* **Visualization & Reporting:** Power BI / Tableau / Matplotlib & Seaborn
-* **Data Source:** [Name of dataset/API, record count, date range, and table structure]
+* **Data Source:** Umuzi 
 
 ---
 
