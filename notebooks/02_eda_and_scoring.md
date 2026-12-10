@@ -13,7 +13,7 @@ Isolate `student_id` and the five permitted early indicators from the cleaned da
 import pandas as pd
 import numpy as np
 
-# Load cleaned dataset and sanitize absences (median = 2)
+# (median = 2)
 df = pd.read_excel("CAPSTONE WORKBOOK.xlsx", sheet_name="cleaned_data")
 valid_median = int(df.loc[df["absences"].between(0, 100), "absences"].median())
 df["absences"] = (
@@ -22,7 +22,7 @@ df["absences"] = (
     .fillna(valid_median)
     .astype(int))
 
-# Restrict features strictly to early indicators (no G2, G3, or demographics)
+# (no G2, G3, or demographics)
 triage_df = df[["student_id", "G1", "failures", "studytime", "absences", "schoolsup"]].copy()
 ```
 
