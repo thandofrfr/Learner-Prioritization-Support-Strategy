@@ -49,6 +49,6 @@
 │   └── processed/           # Cleaned outputs ready for reporting
 ├── notebooks/
 │   ├── 01_data_cleaning.ipynb
-│   └── 02_eda_and_scoring.ipynb
-├── assets/                  # Exported charts and dashboard screenshots
+│   └── 02_eda_and_scoring.md
+├── assets/                  
 └── README.md
