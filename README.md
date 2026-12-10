@@ -6,7 +6,7 @@
 
 ## 1. Executive Summary
 * **Business Problem:** Academic coordinators lacked a systematic way to identify at-risk students early in the term, leading to reactive rather than proactive support.
-* **Solution:** Built an automated Python cleaning pipeline and rule-based prioritization model to segment 1,000+ student records by grade trajectory and structural barriers.
+* **Solution:** Built a Python cleaning pipeline and rule-based prioritization model to segment 1,000+ student records by grade trajectory and structural barriers.
 * **Key Impact / Headline Findings:**
   *  Identified **107 persistent low-performing learners (10.7%)** scoring below 10 across consecutive assessments.
   *  Isolated **high commute time + low weekly study time** as the strongest compounding risk factor among declining students.
