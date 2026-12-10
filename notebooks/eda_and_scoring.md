@@ -20,8 +20,7 @@ df["absences"] = (
     df["absences"]
     .where(df["absences"].between(0, 100), np.nan)
     .fillna(valid_median)
-    .astype(int)
-)
+    .astype(int))
 
 # Restrict features strictly to early indicators (no G2, G3, or demographics)
 triage_df = df[["student_id", "G1", "failures", "studytime", "absences", "schoolsup"]].copy()
