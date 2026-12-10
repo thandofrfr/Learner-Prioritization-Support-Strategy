@@ -1,6 +1,5 @@
-# [Action-Oriented Project Title: e.g., Reducing Learner Dropout Risk via Early-Warning Scoring]
+# Learner Prioritization & Support Strategy
 
-**[Live Interactive Dashboard Link]** | **[Presentation Deck / Case Study PDF]** | **[Dataset Source]**
 
 ![Project Hero Visual](Learner Prioritization & Support Strategy (1).pdf)
 *(Tip: Embed a crisp screenshot of your main Power BI/Tableau dashboard, key chart, or final output table right here so recruiters see tangible results immediately.)*
